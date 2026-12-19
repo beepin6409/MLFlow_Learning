@@ -5,7 +5,7 @@ Hands-on notes and experiments for learning [MLflow](https://mlflow.org/) experi
 ## Setup
 
 ```bash
-pip install mlflow
+pip install mlflow scikit-learn matplotlib seaborn
 ```
 
 ## Usage
