@@ -1,0 +1,8 @@
+# MLflow run output
+mlflow.db
+mlruns/
+mlartifacts/
+confusion_matrix.png
+
+__pycache__/
+.env
